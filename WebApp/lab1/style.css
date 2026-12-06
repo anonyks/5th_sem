@@ -194,3 +194,44 @@ body {
   padding: 20px;
   font-size: 14px;
 }
+
+/* Mobile responsive styles */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hero {
+    flex-direction: column-reverse; /* puts photo above text on mobile */
+    text-align: center;
+    padding: 40px 20px;
+    gap: 24px;
+  }
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .photo {
+    width: 180px;
+    height: 180px;
+  }
+
+  .section {
+    padding: 40px 20px;
+  }
+
+  .card,
+  .edu-card {
+    width: 100%;
+    max-width: 340px;
+  }
+}
