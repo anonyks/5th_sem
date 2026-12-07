@@ -1,4 +1,6 @@
-/* reset default spacing */
+/* selector { property: value; } */
+/* reset */
+
 * {
   margin: 0;
   padding: 0;
@@ -85,14 +87,12 @@ body {
   display: inline-block; /* allows padding on link */
   background-color: #0a0a0a;
   color: #00ff00;
-  font-family: "Courier New", Courier, monospace;
   font-weight: bold;
   text-decoration: none;
   padding: 12px 24px;
   border: 1px solid #00ff00;
   border-radius: 4px;
   font-size: 15px;
-  cursor: pointer;
 }
 
 .btn:hover {
@@ -185,6 +185,10 @@ body {
   text-decoration: none;
 }
 
+.contact-item {
+  display: inline-block; /* keeps label and link together */
+}
+
 /* Footer */
 .footer {
   background-color: #141414;
@@ -233,5 +237,9 @@ body {
   .edu-card {
     width: 100%;
     max-width: 340px;
+  }
+
+  .pipe {
+    display: none; /* hides | when stacked on mobile */
   }
 }
