@@ -1,0 +1,194 @@
+/* selector { property: value; } */
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* padding stays inside width */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* navbar */
+.navbar {
+  background-color: #1f2d3d;
+  color: white;
+  padding: 14px 40px;
+  display: flex; /* logo and links in one row */
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* logo and links */
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none; /* removes bullets */
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+}
+
+/* sections */
+section {
+  padding: 40px 20px;
+}
+
+h1,
+h2 {
+  margin-bottom: 12px;
+}
+
+h3 {
+  margin: 14px 0 6px;
+}
+
+.alt {
+  background-color: #eef2f6;
+}
+
+/* guide */
+.lists {
+  display: flex;
+  flex-wrap: wrap; /* wraps cards */
+  justify-content: center;
+  gap: 40px;
+}
+
+.steps {
+  text-align: left;
+  padding-left: 20px;
+}
+
+.full {
+  width: 100%; /* full line, cards go below */
+}
+
+.genres {
+  list-style: none; /* removes bullets */
+}
+
+.genres li {
+  display: inline; /* items in one row */
+  margin: 0 6px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #aab4bf;
+  border-radius: 6px;
+  padding: 10px 24px 14px;
+  text-align: left;
+}
+
+/* table */
+table {
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #000;
+  padding: 8px 14px;
+}
+
+th {
+  background-color: #1f2d3d;
+  color: white;
+}
+
+/* total row */
+.total td {
+  font-weight: bold;
+}
+
+.total td:first-child {
+  border-left: 0;
+  border-bottom: 0;
+}
+
+.book-photos {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid #1f2d3d;
+}
+
+/* outside link */
+.external {
+  color: #1a5fb4;
+}
+
+/* styled audio */
+.player {
+  width: 300px;
+  padding: 1px;
+  background-color: #1f2d3d;
+  border-radius: 30px;
+}
+
+/* forms */
+.forms {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.form {
+  width: 280px;
+  text-align: left;
+  border: 1px solid #aab4bf;
+  border-radius: 6px;
+  padding: 14px 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  padding: 6px;
+}
+
+button {
+  padding: 6px 14px;
+  background-color: #e07a1f;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+}
+
+/* footer */
+.footer {
+  background-color: #1f2d3d;
+  color: white;
+  padding: 16px;
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  section {
+    padding: 30px 16px;
+  }
+}
