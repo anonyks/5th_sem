@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>b⊙⊙k</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!--navigation bar-->
+    <header>
+        <nav class="navbar">
+            <div class="logo">b⊙⊙k</div>
+            <ul class="nav-links">
+                <li><a href="#books" class="nav-link">Books</a></li>
+                <li><a href="#audio" class="nav-link">Audio</a></li>
+                <li><a href="#join" class="nav-link">Join</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!--hero section-->
+        <section>
+            <img src="https://placehold.co/150x150/dee2e6/495057/png?text=Library" alt="mascot" width="150">
+            <h1>Borrow and listen to books on campus</h1>
+            <p>A small campus library. Borrow, read and listen for free.</p>
+        </section>
+
+        <!--lists-->
+        <section class="alt">
+            <h2>Library Guide</h2>
+            <div class="lists">
+
+                <div class="full">
+                    <h3>Genres</h3>
+                    <ul class="genres">
+                        <li>Fiction</li>
+                        <li>Science</li>
+                        <li>History</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>How to borrow</h3>
+                    <ol>
+                        <li>Search the book.</li>
+                        <li>Show your library card.</li>
+                        <li>Return it in 14 days.</li>
+                    </ol>
+                </div>
+
+                <div class="card">
+                    <h3>Top 3 borrowed</h3>
+                    <ol class="steps">
+                        <li>Book 2</li>
+                        <li>Book 1</li>
+                        <li>Book 3</li>
+                    </ol>
+                </div>
+
+                <!--plain list-->
+                <div class="card">
+                    <h3>Library rules</h3>
+                    <ul>
+                        <li>Keep silence.</li>
+                        <li>No food inside.</li>
+                        <li>Handle books with care.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!--table-->
+        <section id="books">
+            <h2>Book Inventory</h2>
+            <table>
+                <tr>
+                    <th>S.No.</th>
+                    <th>Book Name</th>
+                    <th>Book Photos</th>
+                    <th>Book Qty</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Book 1</td>
+                    <td><img src="https://placehold.co/120x160/dee2e6/495057/png?text=Book+1" alt="Book 1" class="book-photos"></td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Book 2</td>
+                    <td><img src="https://placehold.co/120x160/dee2e6/495057/png?text=Book+2" alt="Book 2" class="book-photos"></td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Book 3</td>
+                    <td><img src="https://placehold.co/120x160/dee2e6/495057/png?text=Book+3" alt="Book 3" class="book-photos"></td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Book 4</td>
+                    <td><img src="https://placehold.co/120x160/dee2e6/495057/png?text=Book+4" alt="Book 4" class="book-photos"></td>
+                    <td>6</td>
+                </tr>
+                <tr class="total">
+                    <td colspan="3">Total Books:</td>
+                    <td>18</td>
+                </tr>
+            </table>
+
+            <!--opens in new tab-->
+            <p>
+                <a href="https://openlibrary.org/" target="_blank" class="external">More books on Open Library</a>
+            </p>
+
+            <!--jumps to join-->
+            <p>
+                <a href="#join">Can't find a book? Request it here</a>
+            </p>
+        </section>
+
+        <!--audio-->
+        <section id="audio" class="alt">
+            <h2>Audiobook Samples</h2>
+            <p>Romeo and Juliet, Act 1</p>
+            <!--loop = repeats-->
+            <audio controls loop>
+                <source src="https://archive.org/download/romeo_and_juliet_librivox/Romeo_and_Juliet_Act_1_64kb.mp3" type="audio/mpeg">
+            </audio>
+            <p>Romeo and Juliet, Act 2</p>
+            <audio controls class="player" src="https://archive.org/download/romeo_and_juliet_librivox/Romeo_and_Juliet_Act_2_64kb.mp3"></audio>
+        </section>
+
+        <!--forms-->
+        <section id="join">
+            <h2>Join the Library</h2>
+            <div class="forms">
+
+                <!--required = must fill-->
+                <div>
+                    <h3>Student Form</h3>
+                    <form>
+                        <label>Name: <input type="text" name="name" placeholder="Your Name" required></label>
+                        <label>Roll No: <input type="text" name="roll" placeholder="THA0XXBCT0XX" required></label>
+                        <label>Email: <input type="email" name="email" placeholder="name@example.com" required></label>
+                        <button type="submit">Register</button>
+                        <button type="reset">Clear</button>
+                    </form>
+                </div>
+
+                <div>
+                    <h3>Book Request Form</h3>
+                    <form class="form">
+                        <label>Book Name: <input type="text" name="book" required></label>
+                        <label>Genre:
+                            <select name="genre">
+                                <option>Fiction</option>
+                                <option>Science</option>
+                                <option>History</option>
+                            </select>
+                        </label>
+                        <label>Copies: <input type="number" name="copies" min="1" max="10" value="1" required></label>
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 b⊙⊙k</p>
+    </footer>
+
+</body>
+</html>
